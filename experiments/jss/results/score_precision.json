@@ -1,0 +1,30 @@
+{
+  "german": {
+    "test_records": 300,
+    "mean_absolute_logit_error": 0.0006230104741948209,
+    "max_absolute_logit_error": 0.0020803655597783077,
+    "max_per_record_bound": 0.013763859637117517,
+    "violations": 0,
+    "max_sigmoid_error": 0.000519326962511335,
+    "threshold_half_disagreements": 0,
+    "public_design": {
+      "versions": 96,
+      "protected_dimensions": 9,
+      "rank": 9
+    }
+  },
+  "default": {
+    "test_records": 9000,
+    "mean_absolute_logit_error": 0.000844483677288018,
+    "max_absolute_logit_error": 0.004189799741823652,
+    "max_per_record_bound": 0.015093473999935329,
+    "violations": 0,
+    "max_sigmoid_error": 0.0009106404369498278,
+    "threshold_half_disagreements": 1,
+    "public_design": {
+      "versions": 96,
+      "protected_dimensions": 11,
+      "rank": 11
+    }
+  }
+}

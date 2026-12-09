@@ -1,0 +1,29 @@
+{
+  "blocks": 8,
+  "scenarios": {
+    "public_heavy": [
+      60,
+      2,
+      1
+    ],
+    "protected_heavy": [
+      4,
+      59,
+      0
+    ],
+    "short_lived": [
+      4,
+      52,
+      7
+    ]
+  },
+  "arms": [
+    "grouped",
+    "cached",
+    "subtotal",
+    "gcm"
+  ],
+  "versions": 64,
+  "backend": "native Paillier; AES-256-GCM",
+  "control_plane_timed": false
+}

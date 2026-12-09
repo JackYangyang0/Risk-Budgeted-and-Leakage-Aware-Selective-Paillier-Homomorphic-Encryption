@@ -1,0 +1,52 @@
+{
+  "runtime": "CPython 3.12.14",
+  "key_bits": 2048,
+  "datasets": {
+    "german": {
+      "fields": {
+        "records": 24,
+        "encrypted_slots": 9,
+        "public_fields": 11,
+        "protected_binary_bytes": 4608,
+        "store_bytes": 182230
+      },
+      "weighted_subtotal": {
+        "records": 24,
+        "encrypted_slots": 1,
+        "public_fields": 11,
+        "protected_binary_bytes": 512,
+        "store_bytes": 60382
+      },
+      "sealed_subtotal": {
+        "records": 24,
+        "encrypted_slots": 1,
+        "public_fields": 11,
+        "protected_binary_bytes": 44,
+        "store_bytes": 49750
+      }
+    },
+    "default": {
+      "fields": {
+        "records": 24,
+        "encrypted_slots": 11,
+        "public_fields": 12,
+        "protected_binary_bytes": 5632,
+        "store_bytes": 211882
+      },
+      "weighted_subtotal": {
+        "records": 24,
+        "encrypted_slots": 1,
+        "public_fields": 12,
+        "protected_binary_bytes": 512,
+        "store_bytes": 57490
+      },
+      "sealed_subtotal": {
+        "records": 24,
+        "encrypted_slots": 1,
+        "public_fields": 12,
+        "protected_binary_bytes": 44,
+        "store_bytes": 46858
+      }
+    }
+  }
+}

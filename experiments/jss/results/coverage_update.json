@@ -1,0 +1,122 @@
+{
+  "dataset": "default",
+  "held_out_position": 292,
+  "contracts": {
+    "active": {
+      "receipt": {
+        "handle": "row-a",
+        "key_id": "d397db504417474d9c05370be2628e85",
+        "source_model_id": "dormant",
+        "purpose": "credit-reassessment"
+      },
+      "trace": [
+        {
+          "actor": "provider",
+          "endpoint": "context",
+          "status": 200,
+          "request_bytes": 0,
+          "response_bytes": 2599
+        },
+        {
+          "actor": "provider",
+          "endpoint": "retain",
+          "status": 200,
+          "request_bytes": 12709,
+          "response_bytes": 122
+        }
+      ],
+      "disclosed_fields": [
+        "X1",
+        "X10",
+        "X11",
+        "X15",
+        "X2",
+        "X20",
+        "X4",
+        "X5",
+        "X7",
+        "X8",
+        "X9"
+      ],
+      "ciphertext_slots": 10,
+      "cases": {
+        "dormant": {
+          "status": 200,
+          "outcome": "released",
+          "total_q": -463766,
+          "provider_bytes": 0
+        },
+        "activate-X6": {
+          "status": 409,
+          "outcome": "missing_input",
+          "total_q": null,
+          "provider_bytes": 0
+        },
+        "activate-X3": {
+          "status": 409,
+          "outcome": "missing_input",
+          "total_q": null,
+          "provider_bytes": 0
+        }
+      }
+    },
+    "policy": {
+      "receipt": {
+        "handle": "row-p",
+        "key_id": "d397db504417474d9c05370be2628e85",
+        "source_model_id": "dormant",
+        "purpose": "credit-reassessment"
+      },
+      "trace": [
+        {
+          "actor": "provider",
+          "endpoint": "context",
+          "status": 200,
+          "request_bytes": 0,
+          "response_bytes": 2599
+        },
+        {
+          "actor": "provider",
+          "endpoint": "retain",
+          "status": 200,
+          "request_bytes": 13981,
+          "response_bytes": 122
+        }
+      ],
+      "disclosed_fields": [
+        "X1",
+        "X10",
+        "X11",
+        "X15",
+        "X2",
+        "X20",
+        "X4",
+        "X5",
+        "X7",
+        "X8",
+        "X9"
+      ],
+      "ciphertext_slots": 11,
+      "cases": {
+        "dormant": {
+          "status": 200,
+          "outcome": "released",
+          "total_q": -463766,
+          "provider_bytes": 0
+        },
+        "activate-X6": {
+          "status": 200,
+          "outcome": "released",
+          "total_q": 697984,
+          "provider_bytes": 0
+        },
+        "activate-X3": {
+          "status": 409,
+          "outcome": "missing_input",
+          "total_q": null,
+          "provider_bytes": 0
+        }
+      }
+    }
+  }
+}

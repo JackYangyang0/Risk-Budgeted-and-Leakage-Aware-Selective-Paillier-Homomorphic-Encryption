@@ -1,0 +1,11 @@
+{
+  "model_id": "synthetic-linear-v1",
+  "description": "Synthetic integration fixture; not a fitted credit model.",
+  "feature_names": ["feature_0", "feature_1", "unused_feature", "feature_3"],
+  "weights_q": ["1200", "-800", "0", "350"],
+  "encrypted_features": ["feature_0", "feature_1"],
+  "max_abs_features_q": ["100000", "100000", "100000", "100000"],
+  "x_scale": 1000,
+  "w_scale": 1000,
+  "intercept": -0.25
+}

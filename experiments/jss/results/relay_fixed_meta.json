@@ -1,0 +1,27 @@
+{
+  "host": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+    "logical_cpus": 16,
+    "installed_memory_bytes": 34359738368,
+    "python": "3.12.14",
+    "pycryptodome": "3.23.0",
+    "timer": "perf_counter_ns",
+    "service_transport": "loopback HTTP/1.0 via urllib, fresh connection per request; no TLS or pool",
+    "gc_enabled": true
+  },
+  "blocks": 6,
+  "arms": [
+    "python",
+    "native",
+    "gcm"
+  ],
+  "sizes": [
+    1,
+    8,
+    24
+  ],
+  "key_setup_timed": false,
+  "nonce_bits": 96,
+  "tag_bits": 128
+}

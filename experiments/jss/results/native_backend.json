@@ -1,0 +1,8 @@
+{
+  "integer_class": "Crypto.Math._IntegerCustom",
+  "implementation": {
+    "library": "custom",
+    "api": "ctypes"
+  },
+  "scope": "modular exponentiation in the separate model-reuse benchmark"
+}

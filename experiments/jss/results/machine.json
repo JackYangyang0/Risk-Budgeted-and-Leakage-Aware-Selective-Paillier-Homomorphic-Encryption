@@ -1,0 +1,121 @@
+{
+  "machine": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+    "logical_cpus": 16,
+    "installed_memory_bytes": 34359738368,
+    "python": "3.12.14",
+    "pycryptodome": "3.23.0",
+    "timer": "perf_counter_ns",
+    "service_transport": "loopback HTTP/1.0 via urllib, fresh connection per request; no TLS or pool",
+    "gc_enabled": true
+  },
+  "blocks": 8,
+  "sizes": [
+    1,
+    8,
+    24
+  ],
+  "schedule": {
+    "german": [
+      [
+        "selective",
+        "full",
+        "total",
+        "subtotal"
+      ],
+      [
+        "full",
+        "subtotal",
+        "selective",
+        "total"
+      ],
+      [
+        "total",
+        "selective",
+        "subtotal",
+        "full"
+      ],
+      [
+        "subtotal",
+        "total",
+        "full",
+        "selective"
+      ],
+      [
+        "subtotal",
+        "selective",
+        "total",
+        "full"
+      ],
+      [
+        "selective",
+        "full",
+        "subtotal",
+        "total"
+      ],
+      [
+        "full",
+        "total",
+        "selective",
+        "subtotal"
+      ],
+      [
+        "total",
+        "subtotal",
+        "full",
+        "selective"
+      ]
+    ],
+    "default": [
+      [
+        "total",
+        "selective",
+        "full",
+        "subtotal"
+      ],
+      [
+        "subtotal",
+        "full",
+        "selective",
+        "total"
+      ],
+      [
+        "selective",
+        "subtotal",
+        "total",
+        "full"
+      ],
+      [
+        "full",
+        "total",
+        "subtotal",
+        "selective"
+      ],
+      [
+        "selective",
+        "total",
+        "subtotal",
+        "full"
+      ],
+      [
+        "total",
+        "full",
+        "selective",
+        "subtotal"
+      ],
+      [
+        "full",
+        "subtotal",
+        "total",
+        "selective"
+      ],
+      [
+        "subtotal",
+        "selective",
+        "full",
+        "total"
+      ]
+    ]
+  }
+}

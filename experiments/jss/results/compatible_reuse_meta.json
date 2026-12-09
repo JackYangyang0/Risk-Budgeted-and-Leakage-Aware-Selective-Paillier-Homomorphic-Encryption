@@ -1,0 +1,40 @@
+{
+  "blocks": 12,
+  "prefixes": [
+    1,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96
+  ],
+  "modes": [
+    "fields",
+    "cached",
+    "subtotal"
+  ],
+  "python": "3.12.14",
+  "system": "Windows-10-10.0.19045-SP0",
+  "native_class": "Crypto.Math._IntegerCustom",
+  "native_implementation": {
+    "library": "custom",
+    "api": "ctypes"
+  },
+  "modulus_bits": 2048,
+  "protected_fields": {
+    "german": 9,
+    "default": 11
+  },
+  "distinct_protected_vectors": {
+    "german": 96,
+    "default": 96
+  },
+  "distinct_protected_directions": {
+    "german": 96,
+    "default": 96
+  }
+}

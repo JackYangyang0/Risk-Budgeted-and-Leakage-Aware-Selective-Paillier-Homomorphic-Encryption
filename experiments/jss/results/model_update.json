@@ -1,0 +1,483 @@
+{
+  "dataset": "default",
+  "held_out_position": 292,
+  "purpose": "credit-reassessment",
+  "sessions": {
+    "fields": {
+      "representation": "fields",
+      "source_key": "f77c12d965eb4426b447e677b60da537",
+      "provider_exit_code": 0,
+      "submission": {
+        "receipt": {
+          "handle": "case-001",
+          "key_id": "f77c12d965eb4426b447e677b60da537",
+          "source_model_id": "score-v1",
+          "purpose": "credit-reassessment"
+        },
+        "trace": [
+          {
+            "actor": "provider",
+            "endpoint": "context",
+            "status": 200,
+            "request_bytes": 0,
+            "response_bytes": 2606
+          },
+          {
+            "actor": "provider",
+            "endpoint": "retain",
+            "status": 200,
+            "request_bytes": 13964,
+            "response_bytes": 126
+          }
+        ],
+        "disclosed_fields": [
+          "X1",
+          "X10",
+          "X11",
+          "X15",
+          "X2",
+          "X20",
+          "X3",
+          "X4",
+          "X5",
+          "X7",
+          "X8",
+          "X9"
+        ]
+      },
+      "cases": [
+        {
+          "scenario": "before_approval",
+          "status": 403,
+          "result": null,
+          "code": "version_not_approved",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 403,
+              "request_bytes": 167,
+              "response_bytes": 85
+            }
+          ]
+        },
+        {
+          "scenario": "original",
+          "status": 200,
+          "result": {
+            "record_id": "case-001",
+            "total_q": "457225",
+            "linear_score": -0.17581444748965425
+          },
+          "code": "released",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 200,
+              "request_bytes": 147,
+              "response_bytes": 1534
+            },
+            {
+              "actor": "caller",
+              "endpoint": "release",
+              "status": 200,
+              "request_bytes": 1534,
+              "response_bytes": 187
+            }
+          ],
+          "expected_q": 457225
+        },
+        {
+          "scenario": "protected_weights",
+          "status": 200,
+          "result": {
+            "record_id": "case-001",
+            "total_q": "516475",
+            "linear_score": -0.11656444748965422
+          },
+          "code": "released",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 200,
+              "request_bytes": 167,
+              "response_bytes": 1554
+            },
+            {
+              "actor": "caller",
+              "endpoint": "release",
+              "status": 200,
+              "request_bytes": 1554,
+              "response_bytes": 207
+            }
+          ],
+          "expected_q": 516475
+        },
+        {
+          "scenario": "public_weights",
+          "status": 200,
+          "result": {
+            "record_id": "case-001",
+            "total_q": "478175",
+            "linear_score": -0.15486444748965422
+          },
+          "code": "released",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 200,
+              "request_bytes": 161,
+              "response_bytes": 1548
+            },
+            {
+              "actor": "caller",
+              "endpoint": "release",
+              "status": 200,
+              "request_bytes": 1548,
+              "response_bytes": 201
+            }
+          ],
+          "expected_q": 478175
+        },
+        {
+          "scenario": "tightened_policy",
+          "status": 409,
+          "result": null,
+          "code": "policy_changed",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 409,
+              "request_bytes": 163,
+              "response_bytes": 95
+            }
+          ]
+        },
+        {
+          "scenario": "changed_encoding",
+          "status": 409,
+          "result": null,
+          "code": "encoding_changed",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 409,
+              "request_bytes": 167,
+              "response_bytes": 84
+            }
+          ]
+        },
+        {
+          "scenario": "other_purpose",
+          "status": 403,
+          "result": null,
+          "code": "purpose_mismatch",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 403,
+              "request_bytes": 157,
+              "response_bytes": 64
+            }
+          ]
+        }
+      ]
+    },
+    "subtotal": {
+      "representation": "weighted_subtotal",
+      "source_key": "64759545946b47fcb3ef15b01ab012f3",
+      "provider_exit_code": 0,
+      "submission": {
+        "receipt": {
+          "handle": "case-001",
+          "key_id": "64759545946b47fcb3ef15b01ab012f3",
+          "source_model_id": "score-v1",
+          "purpose": "credit-reassessment"
+        },
+        "trace": [
+          {
+            "actor": "provider",
+            "endpoint": "context",
+            "status": 200,
+            "request_bytes": 0,
+            "response_bytes": 2617
+          },
+          {
+            "actor": "provider",
+            "endpoint": "retain",
+            "status": 200,
+            "request_bytes": 1552,
+            "response_bytes": 126
+          }
+        ],
+        "disclosed_fields": [
+          "X1",
+          "X10",
+          "X11",
+          "X15",
+          "X2",
+          "X20",
+          "X3",
+          "X4",
+          "X5",
+          "X7",
+          "X8",
+          "X9"
+        ]
+      },
+      "cases": [
+        {
+          "scenario": "before_approval",
+          "status": 403,
+          "result": null,
+          "code": "version_not_approved",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 403,
+              "request_bytes": 167,
+              "response_bytes": 85
+            }
+          ]
+        },
+        {
+          "scenario": "original",
+          "status": 200,
+          "result": {
+            "record_id": "case-001",
+            "total_q": "457225",
+            "linear_score": -0.17581444748965425
+          },
+          "code": "released",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 200,
+              "request_bytes": 147,
+              "response_bytes": 1532
+            },
+            {
+              "actor": "caller",
+              "endpoint": "release",
+              "status": 200,
+              "request_bytes": 1532,
+              "response_bytes": 187
+            }
+          ],
+          "expected_q": 457225
+        },
+        {
+          "scenario": "protected_weights",
+          "status": 409,
+          "result": null,
+          "code": "new_subtotal_required",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 409,
+              "request_bytes": 167,
+              "response_bytes": 105
+            }
+          ]
+        },
+        {
+          "scenario": "public_weights",
+          "status": 200,
+          "result": {
+            "record_id": "case-001",
+            "total_q": "478175",
+            "linear_score": -0.15486444748965422
+          },
+          "code": "released",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 200,
+              "request_bytes": 161,
+              "response_bytes": 1546
+            },
+            {
+              "actor": "caller",
+              "endpoint": "release",
+              "status": 200,
+              "request_bytes": 1546,
+              "response_bytes": 201
+            }
+          ],
+          "expected_q": 478175
+        },
+        {
+          "scenario": "tightened_policy",
+          "status": 409,
+          "result": null,
+          "code": "policy_changed",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 409,
+              "request_bytes": 163,
+              "response_bytes": 95
+            }
+          ]
+        },
+        {
+          "scenario": "changed_encoding",
+          "status": 409,
+          "result": null,
+          "code": "encoding_changed",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 409,
+              "request_bytes": 167,
+              "response_bytes": 84
+            }
+          ]
+        },
+        {
+          "scenario": "other_purpose",
+          "status": 403,
+          "result": null,
+          "code": "purpose_mismatch",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 403,
+              "request_bytes": 157,
+              "response_bytes": 64
+            }
+          ]
+        }
+      ]
+    },
+    "rotated_sparse": {
+      "representation": "fields",
+      "source_key": "a61261de7a4b45f2b9bbaa2d905f233c",
+      "provider_exit_code": 0,
+      "submission": {
+        "receipt": {
+          "handle": "case-001",
+          "key_id": "a61261de7a4b45f2b9bbaa2d905f233c",
+          "source_model_id": "score-v1",
+          "purpose": "credit-reassessment"
+        },
+        "trace": [
+          {
+            "actor": "provider",
+            "endpoint": "context",
+            "status": 200,
+            "request_bytes": 0,
+            "response_bytes": 2603
+          },
+          {
+            "actor": "provider",
+            "endpoint": "retain",
+            "status": 200,
+            "request_bytes": 13954,
+            "response_bytes": 126
+          }
+        ],
+        "disclosed_fields": [
+          "X1",
+          "X10",
+          "X11",
+          "X15",
+          "X2",
+          "X20",
+          "X4",
+          "X5",
+          "X7",
+          "X8",
+          "X9"
+        ]
+      },
+      "cases": [
+        {
+          "scenario": "before_approval",
+          "status": 403,
+          "result": null,
+          "code": "version_not_approved",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 403,
+              "request_bytes": 167,
+              "response_bytes": 85
+            }
+          ]
+        },
+        {
+          "scenario": "original",
+          "status": 200,
+          "result": {
+            "record_id": "case-001",
+            "total_q": "697984",
+            "linear_score": 0.06494455251034581
+          },
+          "code": "released",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 200,
+              "request_bytes": 147,
+              "response_bytes": 1534
+            },
+            {
+              "actor": "caller",
+              "endpoint": "release",
+              "status": 200,
+              "request_bytes": 1534,
+              "response_bytes": 186
+            }
+          ],
+          "expected_q": 697984
+        },
+        {
+          "scenario": "activated_missing_field",
+          "status": 409,
+          "result": null,
+          "code": "missing_input",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 409,
+              "request_bytes": 153,
+              "response_bytes": 87
+            }
+          ]
+        },
+        {
+          "scenario": "previous_key",
+          "status": 409,
+          "result": null,
+          "code": "key_mismatch",
+          "trace": [
+            {
+              "actor": "caller",
+              "endpoint": "rescore",
+              "status": 409,
+              "request_bytes": 147,
+              "response_bytes": 79
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
